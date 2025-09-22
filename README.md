@@ -95,7 +95,6 @@ Seja C(n) o número total de comparações para um array de tamanho n:
 \[C(n) = 2C(n/2) + 2, \quad n > 2\] 
 
 Logo, podemos concluir que o número de comparações feitas aumentam linearmente depois da execução do algoritmo.
----
 
 ### Análise da complexidade assintótica pela aplicação do Teorema Mestre
 
